@@ -1,0 +1,13 @@
+file,kind,published_date,source_url,sha256
+annual_threat_assessment_2026.pdf,raw,2026-03-14,https://archive.dni.gov/files/ODNI/documents/assessments/ATA-2026-Unclassified-Report.pdf,24143e3f582b687167d4268895f017984faa383f2e5e684e184cca92da0a6e61
+sdg_report_2026.pdf,raw,2026,https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf,cce933e1f6a453496c023821e28ba362f46bc044389e82ef59bff9781b99d25c
+trade_development_report_2026.pdf,raw,2026-09,https://brasil.un.org/sites/default/files/2026-10/tdr2026_en_0.pdf,d656441fa2dbae28523619a999f5f8bd9f7d210780e8685ebaa9633ab4320d38
+uscc_annual_report_2026.pdf,raw,2026-11-18,https://www.uscc.gov/sites/default/files/2026-11/2026_Annual_Report_to_Congress.pdf,ad58f77881158f39fce79ef1f2598842dad54ae866bcddddb963f0f401af263c
+ustr_trade_estimate_2026.pdf,raw,2026,https://ustr.gov/sites/default/files/files/Press/Releases/2026/National%20Trade%20Estimate%20Report%202026.pdf,b5aff347c87bb8f15f870209df028920dced42c37e59d83c5feb376102f8f30b
+world_investment_report_2026.pdf,raw,2026-07,https://digitallibrary.un.org/record/4129531/files/UNCTAD_WIR_2026-EN.pdf,cacdf82ae0f2b96096403eb496aaba9273cd8bcf5745eec1fed86b2d8c0a8223
+annual_threat_assessment_2026.txt,extracted,2026-03-14,,12ada86518f45fdcf045824d1ccd25e7877fc06c4c85e71b8314714ca6df3b8e
+sdg_report_2026.txt,extracted,2026,,2bca95083a189b069526dc24d69cd2801fa52d960756c6498b3ed16af9a3d55d
+trade_development_report_2026.txt,extracted,2026-09,,f14c2698f2fdb561bfa94e8d6b637b1098ef995ecb66b028c466286b2d91db24
+uscc_annual_report_2026.txt,extracted,2026-11-18,,84becbf1c4b46fd7c661928dbf1773f84c079d69edbe00d9b4b55cc270a08938
+ustr_trade_estimate_2026.txt,extracted,2026,,1a1e9e130bc4a26f1289a5dd99a07ac562f7c0c0d6f2f3e2723af57575c0f4af
+world_investment_report_2026.txt,extracted,2026-07,,bef6099e3869abc1cd4630910ea279a1b50d83074cf12a0f3e321948f3baf571
