@@ -1,0 +1,181 @@
+{
+  "priced-in": {
+    "source_sha256": "368fcd91f005756e7d55818815324f5483d83b166578cfc3cb4db40bb579c69a",
+    "last_pdf_page": 187,
+    "last_chapter": 18,
+    "paragraphs": 2308,
+    "bytes": 299991,
+    "next_paragraph_with_separator_bytes": 283,
+    "sha256": "4a1329390f95a436f1f1954b19e0d97165f67824c0d4d5bf7f0f6138c658cc20",
+    "qwen3_tokens": 71610
+  },
+  "escape-to-normalcy": {
+    "parts": [
+      {
+        "chapter": 1,
+        "posted": "2026-09-18",
+        "post": "post-125590385",
+        "included_paragraphs": 52
+      },
+      {
+        "chapter": 2,
+        "posted": "2026-09-18",
+        "post": "post-125590418",
+        "included_paragraphs": 57
+      },
+      {
+        "chapter": 3,
+        "posted": "2026-09-18",
+        "post": "post-125590436",
+        "included_paragraphs": 44
+      },
+      {
+        "chapter": 4,
+        "posted": "2026-09-18",
+        "post": "post-125590466",
+        "included_paragraphs": 95
+      },
+      {
+        "chapter": 5,
+        "posted": "2026-09-18",
+        "post": "post-125590493",
+        "included_paragraphs": 80
+      },
+      {
+        "chapter": 6,
+        "posted": "2026-09-19",
+        "post": "post-125615249",
+        "included_paragraphs": 72
+      },
+      {
+        "chapter": 7,
+        "posted": "2026-09-20",
+        "post": "post-125650442",
+        "included_paragraphs": 156
+      },
+      {
+        "chapter": 8,
+        "posted": "2026-09-21",
+        "post": "post-125678756",
+        "included_paragraphs": 81
+      },
+      {
+        "chapter": 9,
+        "posted": "2026-09-22",
+        "post": "post-125708102",
+        "included_paragraphs": 110
+      },
+      {
+        "chapter": 10,
+        "posted": "2026-09-23",
+        "post": "post-125729837",
+        "included_paragraphs": 86
+      },
+      {
+        "chapter": 11,
+        "posted": "2026-09-24",
+        "post": "post-125756879",
+        "included_paragraphs": 54
+      },
+      {
+        "chapter": 12,
+        "posted": "2026-09-25",
+        "post": "post-125787794",
+        "included_paragraphs": 79
+      },
+      {
+        "chapter": 13,
+        "posted": "2026-09-26",
+        "post": "post-125815520",
+        "included_paragraphs": 94
+      },
+      {
+        "chapter": 14,
+        "posted": "2026-09-28",
+        "post": "post-125872190",
+        "included_paragraphs": 62
+      },
+      {
+        "chapter": 15,
+        "posted": "2026-09-29",
+        "post": "post-125891975",
+        "included_paragraphs": 51
+      },
+      {
+        "chapter": 16,
+        "posted": "2026-09-30",
+        "post": "post-125923664",
+        "included_paragraphs": 48
+      }
+    ],
+    "next_paragraph_with_separator_bytes": 334,
+    "bytes": 299953,
+    "sha256": "e2fe9487f1848b035875abf5e13c8e6f0cb01c5713da14f76ca54482cf97de44",
+    "paragraphs": 1221,
+    "qwen3_tokens": 64136
+  },
+  "void-jumper": {
+    "parts": [
+      {
+        "chapter": 1,
+        "section": "OEBPS/sections/section0003.xhtml",
+        "included_paragraphs": 74
+      },
+      {
+        "chapter": 2,
+        "section": "OEBPS/sections/section0004.xhtml",
+        "included_paragraphs": 213
+      },
+      {
+        "chapter": 3,
+        "section": "OEBPS/sections/section0005.xhtml",
+        "included_paragraphs": 176
+      },
+      {
+        "chapter": 4,
+        "section": "OEBPS/sections/section0006.xhtml",
+        "included_paragraphs": 223
+      },
+      {
+        "chapter": 5,
+        "section": "OEBPS/sections/section0007.xhtml",
+        "included_paragraphs": 197
+      },
+      {
+        "chapter": 6,
+        "section": "OEBPS/sections/section0008.xhtml",
+        "included_paragraphs": 196
+      },
+      {
+        "chapter": 7,
+        "section": "OEBPS/sections/section0009.xhtml",
+        "included_paragraphs": 58
+      },
+      {
+        "chapter": 8,
+        "section": "OEBPS/sections/section0010.xhtml",
+        "included_paragraphs": 138
+      },
+      {
+        "chapter": 9,
+        "section": "OEBPS/sections/section0011.xhtml",
+        "included_paragraphs": 178
+      },
+      {
+        "chapter": 10,
+        "section": "OEBPS/sections/section0012.xhtml",
+        "included_paragraphs": 279
+      },
+      {
+        "chapter": 11,
+        "section": "OEBPS/sections/section0013.xhtml",
+        "included_paragraphs": 28
+      }
+    ],
+    "next_paragraph_with_separator_bytes": 277,
+    "bytes": 299753,
+    "sha256": "b7aec535ae7f0501a4c77aff85147f51b581503d98bd15631abe7c4ecaa05fa1",
+    "paragraphs": 1760,
+    "qwen3_tokens": 70179
+  }
+}
